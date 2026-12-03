@@ -1,5 +1,11 @@
 # Website change log
 
+## 3 December 2026 — plain HTML portfolio
+
+- Replaced the themed homepage and 404 page with plain HTML and local Times New Roman typography.
+- Removed the stylesheet and decorative assets so the homepage needs only one response.
+- Made all five project descriptions visible and kept the existing GitHub links.
+
 ## 12 October 2026 — retro-futuristic engineering archive
 
 - Redesigned the site around a TVA-inspired cream, burnt-orange and dark-brown palette.
